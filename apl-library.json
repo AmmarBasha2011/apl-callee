@@ -1,0 +1,20 @@
+{
+  "name": "callee",
+  "package": "callee",
+  "version": "1.0.0",
+  "title": "مكتبة callee — مكتبة callee للغة APL للغة APL",
+  "description": "مكتبة callee للغة APL. كلمات عربية للغة APL تلف حزمة callee.",
+  "entry": "callee_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "callee"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "callee"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-callee"
+}
