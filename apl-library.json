@@ -3,7 +3,7 @@
  "package": "callee",
  "version": "1.0.0",
  "title": "مكتبة callee للغة APL",
- "description": "مكتبة callee للغة APL. كلمات عربية للغة APL تلف حزمة callee.",
+ "description": "مطابقات وسائط لـ unittest.mock بأسماء عربية: الأعداد الحقيقية والكسرية وأنواعها.",
  "entry": "callee_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
